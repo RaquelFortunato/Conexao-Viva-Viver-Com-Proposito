@@ -73,6 +73,7 @@ Siga o projeto nas redes:
 * **YouTube**: [Conexão Viva](https://www.youtube.com/@ConexãoVivaViverComProposito)
 * **TikTok**: [Conexão Viva](https://tiktok.com/@conexaovivercomproposito)
 * **Kwai**: [Conexão Viva](https://kwai-video.com/u/@conexaovivaviv/KBSCwhE1)
+* **Facebook**: [Conexão Viva](https://www.facebook.com/share/1MQLJCQfa5/)
 
 ---
 
