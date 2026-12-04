@@ -1,5 +1,7 @@
 # 🌟 Conexão Viva - Viver com Propósito
 
+![Logo](assets/logo.jpeg)
+
 Aplicativo cristão devocional de código aberto, criado para fortalecer a fé, a comunhão e o crescimento espiritual diário através da Palavra, orações, louvores, jornadas e reflexões.
 
 ---
@@ -19,6 +21,31 @@ Aplicativo cristão devocional de código aberto, criado para fortalecer a fé, 
 
 ---
 
+## 📸 Telas do Aplicativo
+
+### 1. Cadastro
+![Tela de Cadastro](assets/01-cadastro.jpeg)
+
+### 2. Bem-vindo
+![Tela de Boas-Vindas](assets/02-bemvindo.jpeg)
+
+### 3. Tela Inicial
+![Tela Home](assets/03-home.jpeg)
+
+### 4. Bíblia
+![Tela da Bíblia](assets/04-biblia.jpeg)
+
+### 5. Planos de Leitura
+![Planos de Leitura](assets/05-planos.jpeg)
+
+### 6. Explorar
+![Tela Explorar](assets/06-explorar.jpeg)
+
+### 7. Configurações
+![Tela de Configurações](assets/07-config.jpeg)
+
+---
+
 ## 📱 O que o Aplicativo Oferece
 
 * **✨ Devocional & Conteúdo Diário**: Citação diária, reflexão diária e oração diária para guiar a caminhada com Deus.
@@ -32,12 +59,6 @@ Aplicativo cristão devocional de código aberto, criado para fortalecer a fé, 
 * **💬 Mensagens & Louvores**: Mensagens inspiradoras e louvores para adoração.
 * **📜 Harpa Cristã, Cantor Cristão & Áudios**: Hinos tradicionais, fábulas edificantes e playlists de música em áudio.
 * **🙏 Comunidade & Interação**: Mural de oração, opção para compartilhar o aplicativo com amigos, envio de feedback e sugestões.
-
----
-
-## 📸 Telas do Aplicativo
-
-*(Em breve - adicionarei screenshots das principais telas)*
 
 ---
 
