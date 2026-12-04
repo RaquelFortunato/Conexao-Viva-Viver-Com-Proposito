@@ -1,6 +1,21 @@
 # 🌟 Conexão Viva - Viver com Propósito
 
-Aplicativo desenvolvido com foco em código aberto para a comunidade, criado para fortalecer a fé, a comunhão e o crescimento espiritual diário através da Palavra, orações, louvores, jornadas e reflexões.
+Aplicativo cristão devocional de código aberto, criado para fortalecer a fé, a comunhão e o crescimento espiritual diário através da Palavra, orações, louvores, jornadas e reflexões.
+
+---
+
+## 📲 Baixar o Aplicativo
+
+👉 **[Baixar versão mais recente (APK)](https://github.com/RaquelFortunato/Conexao-Viva-Viver-Com-Proposito/releases/latest)**
+
+---
+
+## 📱 Como Instalar no Celular
+
+1. Clique no link acima para baixar o APK
+2. No celular, abra o arquivo baixado
+3. Se aparecer aviso, permita **"Instalar de fontes desconhecidas"**
+4. Pronto! O app estará instalado
 
 ---
 
@@ -20,6 +35,12 @@ Aplicativo desenvolvido com foco em código aberto para a comunidade, criado par
 
 ---
 
+## 📸 Telas do Aplicativo
+
+*(Em breve - adicionarei screenshots das principais telas)*
+
+---
+
 ## 🛠️ Tecnologias Utilizadas
 
 * **React** (Frontend / Interface do Usuário)
@@ -29,6 +50,26 @@ Aplicativo desenvolvido com foco em código aberto para a comunidade, criado par
 
 ---
 
+## 🔒 Política de Privacidade
+
+Leia a política completa: **[Política de Privacidade](https://raquelfortunato.github.io/politica-de-privacidade-conexao-viva-viver-com-proposito/)**
+
+---
+
+## 📱 Redes Sociais
+
+Siga o projeto nas redes:
+
+* **YouTube**: [Conexão Viva](https://www.youtube.com/@ConexãoVivaViverComProposito)
+* **TikTok**: [Conexão Viva](https://tiktok.com/@conexaovivercomproposito)
+* **Kwai**: [Conexão Viva](https://kwai-video.com/u/@conexaovivaviv/KBSCwhE1)
+
+---
+
 ## 📄 Licença
 
 Este projeto é distribuído sob a licença **GPL-3.0**, garantindo sua liberdade de uso, modificação e compartilhamento em código aberto.
+
+---
+
+Desenvolvido com ❤️ por **Raquel Fortunato**
