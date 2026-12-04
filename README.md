@@ -23,26 +23,17 @@ Aplicativo cristão devocional de código aberto, criado para fortalecer a fé, 
 
 ## 📸 Telas do Aplicativo
 
-### 1. Cadastro
-![Tela de Cadastro](assets/01-cadastro.jpeg)
+| Cadastro | Bem-vindo | Home |
+|:---:|:---:|:---:|
+| <img src="assets/01-cadastro.jpeg" width="200"> | <img src="assets/02-bemvindo.jpeg" width="200"> | <img src="assets/03-home.jpeg" width="200"> |
 
-### 2. Bem-vindo
-![Tela de Boas-Vindas](assets/02-bemvindo.jpeg)
+| Bíblia | Planos | Explorar |
+|:---:|:---:|:---:|
+| <img src="assets/04-biblia.jpeg" width="200"> | <img src="assets/05-planos.jpeg" width="200"> | <img src="assets/06-explorar.jpeg" width="200"> |
 
-### 3. Tela Inicial
-![Tela Home](assets/03-home.jpeg)
-
-### 4. Bíblia
-![Tela da Bíblia](assets/04-biblia.jpeg)
-
-### 5. Planos de Leitura
-![Planos de Leitura](assets/05-planos.jpeg)
-
-### 6. Explorar
-![Tela Explorar](assets/06-explorar.jpeg)
-
-### 7. Configurações
-![Tela de Configurações](assets/07-config.jpeg)
+| Configurações |
+|:---:|
+| <img src="assets/07-config.jpeg" width="200"> |
 
 ---
 
